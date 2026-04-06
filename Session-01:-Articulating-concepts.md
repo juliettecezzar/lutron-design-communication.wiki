@@ -42,6 +42,7 @@ What to do when it goes wrong and it's not you presenting
 
 
 Links and resources:
+
 [The Minto Pyramid Principle Explained with Examples](https://www.youtube.com/watch?v=j4Y3TdVVBCA)
 
 [Pyramid Principle by Barbara Minto by Pontemo](https://www.youtube.com/watch?v=1y15zjp47KQ)
