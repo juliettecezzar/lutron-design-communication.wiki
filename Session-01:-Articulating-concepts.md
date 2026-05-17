@@ -41,7 +41,7 @@ Where do you begin to articulate creative ideas?
 
 
 
-Links and resources:
+### Links and resources:
 
 [The Minto Pyramid Principle Explained with Examples](https://www.youtube.com/watch?v=j4Y3TdVVBCA)
 
