@@ -1,4 +1,4 @@
-# Session 02: Giving and Receiving Feedback [[slides](https://docs.google.com/presentation/d/1O361g67MHI5g9uHqdXT73xWvJiJsNZhxeFQizvkd8bQ/edit?slide=id.g3dd8f6d8e9e_0_128#slide=id.g3dd8f6d8e9e_0_128)]
+## Session 02: Giving and Receiving Feedback [[slides](https://docs.google.com/presentation/d/1O361g67MHI5g9uHqdXT73xWvJiJsNZhxeFQizvkd8bQ/edit?slide=id.g3dd8f6d8e9e_0_128#slide=id.g3dd8f6d8e9e_0_128)]
 
 ### Why does feedback matter? What is good feedback?
 ### Why is it important to know how to give good feedback?
