@@ -1,7 +1,7 @@
 # Session 02: Giving and Receiving Feedback [[slides](https://docs.google.com/presentation/d/1O361g67MHI5g9uHqdXT73xWvJiJsNZhxeFQizvkd8bQ/edit?slide=id.g3dd8f6d8e9e_0_128#slide=id.g3dd8f6d8e9e_0_128)]
 
-## Why does feedback matter? What is good feedback?
-## Why is it important to know how to give good feedback?
+### Why does feedback matter? What is good feedback?
+### Why is it important to know how to give good feedback?
 
 Three different kinds of feedback:
 - Reaction
@@ -15,8 +15,8 @@ How do we give good feedback?
 Giving personal feedback
 - Specific, timely, actionable
 
-## How do you receive good feedback?
-## Listening and why we find listening so hard
+### How do you receive good feedback?
+### Listening and why we find listening so hard
 
 So then what?
 - Check your expectations
@@ -25,17 +25,17 @@ So then what?
 - Be as non-judgmental as possible
 - Let them finish
 
-## Curve balls, Derailments, and other mixed metaphors
+### Curve balls, Derailments, and other mixed metaphors
 
 How do we know when to discuss and when to defer? 
 How do we defer? 
 How do we know when to push back and when to be flexible?
 How do we push back?
 
-## Asking for feedback
+### Asking for feedback
 
 
-## Links and resources:
+### Links and resources:
 
 [Critique Toolbelt by Figma](https://www.figma.com/blog/design-critiques-at-figma/)
 
