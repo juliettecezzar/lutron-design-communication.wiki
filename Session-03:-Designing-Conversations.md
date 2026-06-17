@@ -1,4 +1,4 @@
-Session 03: Designing Conversations [[slides](https://docs.google.com/presentation/d/1v9CLyxh1o4vaTYuwgy6DP8gmV4NpfNTyIylPUOJIiRo/edit?usp=drive_link)]
+### Session 03: Designing Conversations [[slides](https://docs.google.com/presentation/d/1v9CLyxh1o4vaTYuwgy6DP8gmV4NpfNTyIylPUOJIiRo/edit?usp=drive_link)]
 What are the formal and informal conversations we are having?
 * Elevator run-in
 * Informal one-on-one
@@ -68,6 +68,7 @@ More people, less formal
 
 
 Links and resources:
+
 [Comprehensive Anatomy of all Design Thinking Workshops](https://medium.com/design-bridges/comprehensive-anatomy-of-all-ux-design-thinking-workshops-c416706cd3e2))
 
 [UX/Design Techniques](https://spin.atomicobject.com/ux-design/uxdesign-techniques/)
